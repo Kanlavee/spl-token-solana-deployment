@@ -1,0 +1,23 @@
+{
+  "name": "erc20-solana-deployment",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Minimal setup for deploying an ERC20-like SPL token to Solana testnet or devnet.",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "deploy": "tsx src/deploy.ts",
+    "deploy:testnet": "cross-env SOLANA_CLUSTER=testnet tsx src/deploy.ts",
+    "deploy:devnet": "cross-env SOLANA_CLUSTER=devnet tsx src/deploy.ts"
+  },
+  "dependencies": {
+    "@solana/spl-token": "^0.4.8",
+    "@solana/web3.js": "^1.95.3",
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "cross-env": "^7.0.3",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}
